@@ -1,0 +1,152 @@
+* {
+  color: aqua;
+  background: #000;
+  margin: 10px;
+}
+
+.hedline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #221f1f;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 0 500px;
+  background: #221f1f;
+  border: 2px solid aqua;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+#dog-result {
+  width: 500px;
+  border: 2px solid aqua;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+}
+
+#Cat-img-result {
+  width: 500px;
+  border: 2px solid aqua;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.card {
+  width: 300px;
+  border: 2px solid aqua;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.trow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+h2 {
+  color: #d56f3e;
+}
+
+span {
+  color: #9d6f24;
+}
+
+h4 {
+  text-align: right;
+  color: #3c787e;
+}
+
+.peth {
+  text-align: center;
+  color: #d56f3e;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+h4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #221f1f;
+}
+
+/* ==========================
+   Mobile Responsive
+========================== */
+
+@media screen and (max-width: 768px) {
+  * {
+    margin: 5px;
+    box-sizing: border-box;
+  }
+
+  .hedline {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .hedline h1 {
+    font-size: 28px;
+  }
+
+  .hedline h2 {
+    font-size: 22px;
+  }
+
+  .peth {
+    font-size: 24px;
+  }
+
+  .trow {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card,
+  #dog-result,
+  #Cat-img-result {
+    width: 95%;
+    margin: 15px auto;
+  }
+
+  button {
+    width: 60%;
+    margin: 15px auto;
+    font-size: 16px;
+    border-radius: 5px;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h3 {
+    font-size: 22px;
+  }
+
+  h4 {
+    text-align: center;
+    font-size: 18px;
+  }
+}
