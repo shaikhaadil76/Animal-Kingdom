@@ -21,6 +21,16 @@ button {
   padding: 10px;
 }
 
+button:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  transition: 0.3s;
+}
+
 #dog-result {
   width: 500px;
   border: 2px solid aqua;
